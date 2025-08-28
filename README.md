@@ -1,0 +1,1 @@
+## This is an experimental shit-coded clusterfuck tool for complex DOCX creation using Large Language Models.
